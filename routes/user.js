@@ -12,9 +12,9 @@ router.route("/signup")
 .get(userController.renderSignupForm)
 .post(wrapAsync(userController.signup));
 
-// router.route("/login")
-//  .get("/login",userController.renderLoginForm)
-//  .post("/login", saveRedirectUrl, passport.authenticate("local", { failureRedirect: "/login", failureFlash: true, }), userController.login);
+router.route("/login")
+ .get("/login",userController.renderLoginForm)
+ .post("/login", saveRedirectUrl, passport.authenticate("local", { failureRedirect: "/login", failureFlash: true, }), userController.login);
 
 router.route("/login")
   .get(userController.renderLoginForm)
