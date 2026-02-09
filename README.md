@@ -37,6 +37,7 @@ Passport.js,
 Express Session.
 
 📂 Project Structure
+```
 homevibe/
 │
 ├── models/        # Mongoose Schemas
@@ -46,6 +47,7 @@ homevibe/
 ├── controllers/   # Business Logic
 ├── app.js         # Main App File
 └── package.json
+```
 
 ⚙️ Installation & Setup
 1️⃣ Clone the Repository
